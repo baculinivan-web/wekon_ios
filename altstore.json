@@ -32,6 +32,15 @@
       ],
       "versions": [
         {
+          "version": "0.1.7",
+          "buildVersion": "8",
+          "date": "2026-10-25T12:54:28+03:00",
+          "localizedDescription": "Улучшены история, кэш и восстановление чатов, упоминания и закрепы, предпросмотр и сохранение файлов. Добавлено планирование звонков, обновлены регистрация и навигация на iPad.",
+          "downloadURL": "https://github.com/baculinivan-web/wekon_ios/releases/download/v0.1.7/WekonIOS.ipa",
+          "size": 32734963,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.1.6",
           "buildVersion": "7",
           "date": "2026-10-23T01:46:00+03:00",
