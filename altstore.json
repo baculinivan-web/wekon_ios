@@ -32,6 +32,15 @@
       ],
       "versions": [
         {
+          "version": "0.1.9",
+          "buildVersion": "10",
+          "date": "2026-12-20T01:40:00+03:00",
+          "localizedDescription": "Переработаны голосовые сообщения, видеокружки и глобальный мини-плеер (волна, обрезка, PiP). Ускорены inline-фото (миниатюры), набор текста в композере, загрузка медиа и кеш сообщений (P0-1..P0-4). Исправлены «Поделиться», «Сохранить в Фото» и отправка одиночного фото.",
+          "downloadURL": "https://github.com/baculinivan-web/wekon_ios/releases/download/v0.1.9/WekonIOS.ipa",
+          "size": 37637440,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.1.8",
           "buildVersion": "9",
           "date": "2026-11-07T00:15:33+03:00",
